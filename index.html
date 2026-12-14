@@ -1,13 +1,112 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-  <meta charset="UTF-8">
-  <title>Nabladex</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>∇ Nabladex — Fisica Teorica, Simulazioni & Web App</title>
+  <meta name="description" content="Hub personale di fisica teorica, dispense universitarie, simulazioni e web app." />
+  <link rel="stylesheet" href="style.css" />
 </head>
-<body style="font-family: system-ui, sans-serif; background: #0d1117; color: #e6edf3; display: grid; place-items: center; height: 100vh; margin: 0;">
-  <div style="text-align: center;">
-    <h1>∇ Nabladex</h1>
-    <p>Hub di fisica teorica, dispense e web app — in costruzione.</p>
-  </div>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand">
+        <span class="nabla">∇</span>
+        <span>Nabladex</span>
+      </a>
+      <nav class="nav">
+        <a href="#progetti">Progetti</a>
+        <a href="#about">Info</a>
+        <a href="https://github.com/Nabladex" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="badge">Personal Lab &amp; Archive</div>
+      <h1>Fisica teorica, codice e strumenti interattivi.</h1>
+      <p class="subtitle">
+        Spazio personale dove raccolgo dispense universitarie, simulazioni numeriche
+        e web app create per studiare e giocare al tavolo con gli amici.
+      </p>
+      <div class="hero-actions">
+        <a href="#progetti" class="btn btn-primary">Esplora i progetti</a>
+        <a href="https://github.com/Nabladex" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Organizzazione GitHub</a>
+      </div>
+    </section>
+
+    <section id="progetti" class="section container">
+      <h2 class="section-title">Progetti principali</h2>
+      <div class="grid">
+        <!-- Card 1: Dispense -->
+        <article class="card">
+          <div class="card-top">
+            <span class="tag tag-physics">Fisica Teorica</span>
+            <span class="status status-wip">In aggiornamento</span>
+          </div>
+          <h3>Dispense Universitarie</h3>
+          <p>
+            Appunti rielaborati, dimostrazioni ed esercizi svolti di Meccanica Analitica,
+            Meccanica Quantistica, Elettrodinamica e Fisica Statistica.
+          </p>
+          <div class="card-links">
+            <a href="https://github.com/Nabladex/dispense-fisica" target="_blank" rel="noopener noreferrer">Apri repository →</a>
+          </div>
+        </article>
+
+        <!-- Card 2: Pokerole_Live -->
+        <article class="card">
+          <div class="card-top">
+            <span class="tag tag-app">Web App / VTT</span>
+            <span class="status status-live">Live</span>
+          </div>
+          <h3>Pokérole Live</h3>
+          <p>
+            Virtual Tabletop leggero per giocare a Pokérole online con gli amici:
+            schede dinamiche, tiri d6, arena condivisa e strumenti rapidi per il Master.
+          </p>
+          <div class="card-links">
+            <a href="https://nabladex.github.io/Pokerole_Live/" target="_blank" rel="noopener noreferrer">Avvia app →</a>
+            <a href="https://github.com/Nabladex/Pokerole_Live" target="_blank" rel="noopener noreferrer" class="link-muted">Codice</a>
+          </div>
+        </article>
+
+        <!-- Card 3: Simulazioni -->
+        <article class="card">
+          <div class="card-top">
+            <span class="tag tag-code">Simulazioni &amp; Tool</span>
+            <span class="status status-soon">In arrivo</span>
+          </div>
+          <h3>Simulazioni di Fisica</h3>
+          <p>
+            Script, notebook e piccole applicazioni interattive per visualizzare sistemi
+            dinamici, campi, pacchetti d'onda e modelli statistici.
+          </p>
+          <div class="card-links">
+            <a href="https://github.com/Nabladex" target="_blank" rel="noopener noreferrer" class="link-muted">Vedi tutti i repo →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <div class="about-box">
+        <h2>Cos'è Nabladex</h2>
+        <p>
+          Il nome unisce l'operatore differenziale <strong>nabla (∇)</strong>, simbolo del mio percorso in
+          fisica teorica, al suffisso <strong>-dex</strong>, richiamo agli archivi consultabili e agli
+          strumenti ludici. Tutti i progetti pubblicati qui sono amatoriali, gratuiti e senza scopo di lucro.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Nabladex</span>
+      <span>Dispense: CC BY-NC-SA 4.0 · Codice: Open Source (GPLv3 / MIT)</span>
+    </div>
+  </footer>
 </body>
 </html>
