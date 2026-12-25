@@ -134,6 +134,10 @@ h1, h2, h3 {
   border-radius: 4px;
 }
 
+.brand picture {
+  display: contents;
+}
+
 .brand-logo {
   width: 36px;
   height: 36px;
@@ -296,6 +300,10 @@ h1, h2, h3 {
   background: var(--bg);
   border: 1px solid var(--border);
   padding: 12px;
+}
+
+.logo-frame picture {
+  display: contents;
 }
 
 .hero-logo {
