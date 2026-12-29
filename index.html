@@ -5,6 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Nabladex — Fisica Teorica, Codice &amp; Web App</title>
   <meta name="description" content="Hub personale di fisica teorica, dispense universitarie in LaTeX, laboratori interattivi e web app per il tavolo da gioco." />
+  <link rel="canonical" href="https://nabladex.github.io/" />
+  <meta name="theme-color" content="#FAF8F5" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#13161B" media="(prefers-color-scheme: dark)" />
+
+  <!-- Open Graph / Twitter Card -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="it_IT" />
+  <meta property="og:site_name" content="Nabladex" />
+  <meta property="og:url" content="https://nabladex.github.io/" />
+  <meta property="og:title" content="Nabladex — Fisica Teorica, Codice &amp; Web App" />
+  <meta property="og:description" content="Hub personale di fisica teorica, dispense universitarie in LaTeX, laboratori interattivi e web app per il tavolo da gioco." />
+  <meta property="og:image" content="https://nabladex.github.io/logo.jpg" />
+  <meta property="og:image:alt" content="Emblema Nabladex" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Nabladex — Fisica Teorica, Codice &amp; Web App" />
+  <meta name="twitter:description" content="Hub personale di fisica teorica, dispense universitarie in LaTeX, laboratori interattivi e web app per il tavolo da gioco." />
+  <meta name="twitter:image" content="https://nabladex.github.io/logo.jpg" />
 
   <!-- Favicon vettoriale Nabladex (Carta & Inchiostro) -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23FAF8F5' stroke='%23DCD6CA' stroke-width='2'/%3E%3Cellipse cx='32' cy='34' rx='22' ry='9.5' transform='rotate(-26 32 34)' fill='none' stroke='%231D4ED8' stroke-width='2.6'/%3E%3Cpolygon points='16,20 48,20 32,50' fill='none' stroke='%231C1E21' stroke-width='3.4' stroke-linejoin='miter'/%3E%3Ccircle cx='32' cy='32' r='3.6' fill='%23C83E2B'/%3E%3C/svg%3E" />
@@ -14,7 +31,19 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="style.css?v=10" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('nabladex-theme');
+        var theme = saved === 'dark' || saved === 'light'
+          ? saved
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.dataset.theme = theme;
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="style.css?v=11" />
 </head>
 <body>
   <a href="#main-content" class="skip-link">Vai al contenuto principale</a>
@@ -33,6 +62,13 @@
         <a href="#note">Info</a>
         <a href="#social">Social</a>
         <a href="https://github.com/Nabladex" target="_blank" rel="noopener noreferrer" class="nav-gh">GitHub ↗</a>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Attiva tema scuro" aria-pressed="false">
+          <svg class="theme-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor" stroke="none"></path>
+          </svg>
+          <span class="theme-label">Scuro</span>
+        </button>
       </nav>
     </div>
   </header>
@@ -94,7 +130,11 @@
             Quantistica dei Campi II (46 lezioni), con nuovi corsi in preparazione.
           </p>
           <div class="card-footer">
-            <a href="https://github.com/Nabladex/dispense-fisica" target="_blank" rel="noopener noreferrer">Apri repository →</a>
+            <div class="card-links">
+              <a href="https://github.com/Nabladex/dispense-fisica/blob/main/statmech/StatMech_Dispensa.pdf" target="_blank" rel="noopener noreferrer">StatMech PDF ↗</a>
+              <a href="https://github.com/Nabladex/dispense-fisica/blob/main/qft2/QFT2_Dispensa.pdf" target="_blank" rel="noopener noreferrer">QFT II PDF ↗</a>
+              <a href="https://github.com/Nabladex/dispense-fisica" target="_blank" rel="noopener noreferrer" class="link-muted">Repository</a>
+            </div>
             <span class="license-pill">CC BY-NC-SA 4.0</span>
           </div>
         </article>
@@ -160,7 +200,10 @@
             codice.
           </p>
           <div class="card-footer">
-            <span class="card-note">Repository privato · In sviluppo</span>
+            <div class="card-links">
+              <span class="card-note">Repo privato</span>
+              <a href="#social" class="link-muted">Info su Discord →</a>
+            </div>
             <span class="license-pill">Proprietario</span>
           </div>
         </article>
@@ -228,5 +271,32 @@
       <span class="mono-footer">Dispense: CC BY-NC-SA 4.0 · Open Source: GPL-3.0 / AGPL-3.0 · Alibi Engine: Proprietario</span>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('theme-toggle');
+      if (!btn) return;
+      var label = btn.querySelector('.theme-label');
+
+      function applyTheme(theme) {
+        document.documentElement.dataset.theme = theme;
+        var isDark = theme === 'dark';
+        btn.setAttribute('aria-pressed', String(isDark));
+        btn.setAttribute('aria-label', isDark ? 'Attiva tema chiaro' : 'Attiva tema scuro');
+        if (label) label.textContent = isDark ? 'Chiaro' : 'Scuro';
+      }
+
+      var current = document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
+      applyTheme(current);
+
+      btn.addEventListener('click', function () {
+        var next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        applyTheme(next);
+        try {
+          localStorage.setItem('nabladex-theme', next);
+        } catch (e) {}
+      });
+    })();
+  </script>
 </body>
 </html>
