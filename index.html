@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Nabladex — Fisica Teorica, Codice &amp; Web App</title>
-  <meta name="description" content="Hub personale di fisica teorica, dispense universitarie, simulazioni numeriche e strumenti per il tavolo da gioco." />
+  <meta name="description" content="Hub personale di fisica teorica, dispense universitarie in LaTeX, laboratori interattivi e web app per il tavolo da gioco." />
 
   <!-- Favicon vettoriale Nabladex (Carta & Inchiostro) -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23FAF8F5' stroke='%23DCD6CA' stroke-width='2'/%3E%3Cellipse cx='32' cy='34' rx='22' ry='9.5' transform='rotate(-26 32 34)' fill='none' stroke='%231D4ED8' stroke-width='2.6'/%3E%3Cpolygon points='16,20 48,20 32,50' fill='none' stroke='%231C1E21' stroke-width='3.4' stroke-linejoin='miter'/%3E%3Ccircle cx='32' cy='32' r='3.6' fill='%23C83E2B'/%3E%3C/svg%3E" />
@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="style.css?v=9" />
+  <link rel="stylesheet" href="style.css?v=10" />
 </head>
 <body>
   <a href="#main-content" class="skip-link">Vai al contenuto principale</a>
@@ -47,9 +47,9 @@
           </div>
           <h1>Fisica teorica, codice e strumenti per il tavolo.</h1>
           <p class="subtitle">
-            Dispense universitarie in LaTeX, simulazioni numeriche e web app
-            leggere sviluppate per studiare e giocare con gli amici — tutto
-            pubblico, gratuito e senza fronzoli.
+            Dispense universitarie in LaTeX, laboratori interattivi di fisica e
+            matematica e web app real-time per il tavolo da gioco — tra progetti
+            open source gratuiti e applicazioni in sviluppo.
           </p>
           <div class="hero-actions">
             <a href="#progetti" class="btn btn-primary">Vai ai progetti</a>
@@ -67,7 +67,7 @@
           <div class="mark-meta">
             <span>∇ · fisica</span>
             <span class="sep">/</span>
-            <span>-dex · archivi &amp; vtt</span>
+            <span>-dex · archivi &amp; app</span>
           </div>
         </div>
       </div>
@@ -76,7 +76,7 @@
     <section id="progetti" class="section container">
       <div class="section-head">
         <h2>Progetti</h2>
-        <span class="mono-label">03 repository principali</span>
+        <span class="mono-label">04 progetti attivi</span>
       </div>
 
       <div class="grid">
@@ -89,8 +89,9 @@
           </div>
           <h3>Dispense Universitarie</h3>
           <p>
-            Appunti rielaborati, dimostrazioni ed esercizi svolti di Meccanica
-            Analitica, Meccanica Quantistica, Elettrodinamica e Fisica Statistica.
+            Appunti rielaborati, dimostrazioni ed esercizi in LaTeX modulare
+            con PDF compilati: disponibili Meccanica Statistica e Teoria
+            Quantistica dei Campi II (46 lezioni), con nuovi corsi in preparazione.
           </p>
           <div class="card-footer">
             <a href="https://github.com/Nabladex/dispense-fisica" target="_blank" rel="noopener noreferrer">Apri repository →</a>
@@ -107,8 +108,10 @@
           </div>
           <h3>Pokérole Live</h3>
           <p>
-            Virtual Tabletop per giocare a Pokérole online con gli amici:
-            schede dinamiche, tiri d6, arena condivisa e strumenti rapidi per il Master.
+            Companion e Virtual Tabletop gratuito per Pokérole 3.0 (IT/EN),
+            offline e in Stanze Live su Firebase: 1.239 Pokémon, 852 mosse,
+            314 abilità, Arena 1v1/2v2/Orde, mappa interattiva con token, Gare,
+            Pokédex e toolkit Master.
           </p>
           <div class="card-footer">
             <div class="card-links">
@@ -119,21 +122,46 @@
           </div>
         </article>
 
-        <!-- 03: Simulazioni -->
+        <!-- 03: NablaBoard -->
         <article class="card">
           <div class="card-top">
             <span class="card-index">03</span>
-            <span class="tag tag-code">Simulazioni</span>
-            <span class="status status-soon">In arrivo</span>
+            <span class="tag tag-code">Laboratorio Interattivo</span>
+            <span class="status status-live">● Live</span>
           </div>
-          <h3>Simulazioni &amp; Script</h3>
+          <h3>NablaBoard</h3>
           <p>
-            Notebook e strumenti interattivi per visualizzare sistemi dinamici,
-            campi, pacchetti d'onda e modelli di fisica statistica.
+            Laboratorio web interattivo di fisica e analisi matematica: moto
+            parabolico, oscillatore armonico smorzato con ritratto di fase,
+            derivate e integrali con KaTeX, modalità lavagna ed export di
+            verifiche in PDF e LaTeX.
           </p>
           <div class="card-footer">
-            <a href="https://github.com/Nabladex" target="_blank" rel="noopener noreferrer" class="link-muted">Tutti i repository →</a>
-            <span class="license-pill">Open Source</span>
+            <div class="card-links">
+              <a href="https://nabladex.github.io/nablaboard/" target="_blank" rel="noopener noreferrer" class="link-accent">Avvia app →</a>
+              <a href="https://github.com/Nabladex/nablaboard" target="_blank" rel="noopener noreferrer" class="link-muted">Codice</a>
+            </div>
+            <span class="license-pill">AGPL-3.0</span>
+          </div>
+        </article>
+
+        <!-- 04: Alibi Engine -->
+        <article class="card">
+          <div class="card-top">
+            <span class="card-index">04</span>
+            <span class="tag tag-saas">Web App / SaaS</span>
+            <span class="status status-beta">In beta privata</span>
+          </div>
+          <h3>Alibi Engine</h3>
+          <p>
+            Motore web real-time bilingue (IT/EN) per cene con delitto digitali
+            con architettura Zero-Spoiler: viste sincronizzate per Host,
+            Giocatori e TV 16:9, temi dinamici e scenari modulari separati dal
+            codice.
+          </p>
+          <div class="card-footer">
+            <span class="card-note">Repository privato · In sviluppo</span>
+            <span class="license-pill">Proprietario</span>
           </div>
         </article>
       </div>
@@ -148,8 +176,9 @@
         <p>
           Il nome mette insieme l'operatore differenziale <strong>nabla (∇)</strong>,
           simbolo del mio percorso in fisica teorica, e il suffisso <strong>-dex</strong>,
-          richiamo agli archivi strutturati e agli strumenti ludici. Ogni risorsa
-          qui è mantenuta in autonomia, gratuita e senza scopo di lucro.
+          richiamo agli archivi strutturati e agli strumenti ludici. Le dispense
+          e i progetti open source sono gratuiti e liberi, affiancati da
+          applicazioni sperimentali e piattaforme SaaS in sviluppo autonomo.
         </p>
       </div>
     </section>
@@ -196,7 +225,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <span>© 2026 Nabladex</span>
-      <span class="mono-footer">Dispense: CC BY-NC-SA 4.0 · Codice: GPL-3.0 / MIT</span>
+      <span class="mono-footer">Dispense: CC BY-NC-SA 4.0 · Open Source: GPL-3.0 / AGPL-3.0 · Alibi Engine: Proprietario</span>
     </div>
   </footer>
 </body>
